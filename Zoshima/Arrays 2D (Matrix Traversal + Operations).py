@@ -1,4 +1,3 @@
-
 def solution(matrix: list) -> str:
     if not matrix or not matrix[0]:
         return "[]\n[]\n0"
