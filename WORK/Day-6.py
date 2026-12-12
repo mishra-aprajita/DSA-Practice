@@ -3,6 +3,7 @@
 #2️⃣ Middle loop (j) → har i ke liye n times chalega
 #3️⃣ Inner loop (k) → har j ke liye n times chalega
 
+
 n = 3
 
 for i in range(n):
