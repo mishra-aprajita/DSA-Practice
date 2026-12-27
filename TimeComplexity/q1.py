@@ -22,6 +22,7 @@ for i in range(n):
     for j in range(n):
         print(i, j)
 
+
 # O(n³) Cubic
 for i in range(n):
     for j in range(n):
