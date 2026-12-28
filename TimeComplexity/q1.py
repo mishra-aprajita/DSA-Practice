@@ -29,6 +29,7 @@ for i in range(n):
         for k in range(n):
             print(i, j, k)
             
+            
 # O(log n)
 n = 16
 
